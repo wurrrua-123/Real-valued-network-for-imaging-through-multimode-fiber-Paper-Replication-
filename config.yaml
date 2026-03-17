@@ -1,0 +1,22 @@
+data:
+  root: "data/real"
+
+model:
+  in_size: 120
+  out_size: 92
+  in_channels: 1
+
+train:
+  batch_size: 16
+  epochs: 200
+  lr: 0.001
+  num_workers: 2
+  seed: 42
+  log_every: 50
+  device: "auto"
+  save_dir: "runs"
+
+eval:
+  batch_size: 16
+  checkpoint: "runs/real_ann_best.pt"
+  device: "cuda"

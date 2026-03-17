@@ -1,0 +1,25 @@
+/data/
+
+/Data_751/
+
+/runs/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
